@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>샌디앱 다운로드</title>
+  <style>
+    body { margin:0; display:flex; flex-direction:column;
+           align-items:center; justify-content:center;
+           min-height:100vh; background:#334155; font-family:sans-serif; }
+    .logo { color:#EA27C2; font-size:2.5rem; font-weight:900;
+              letter-spacing:2px; margin-bottom:8px; }
+    p { color:#CBD5E1; font-size:1rem; margin:0 0 32px; }
+    .btn { display:block; padding:16px 40px; border-radius:50px;
+            font-size:1.1rem; font-weight:700; text-decoration:none;
+            margin:8px; text-align:center; }
+    .android { background:#EA27C2; color:#fff; }
+    .ios     { background:#fff; color:#334155; }
+    .note    { color:#64748B; font-size:0.8rem; margin-top:24px; }
+  </style>
+  <script>
+    (function(){
+      var ua = navigator.userAgent.toLowerCase();
+      if (/iphone|ipad|ipod/.test(ua)) {
+        window.location.href = "https://apps.apple.com/kr/app/샌디/id1521407322";
+      } else if (/android/.test(ua)) {
+        window.location.href = "https://play.google.com/store/apps/details?id=com.hi.pineapple&pcampaignid=web_share";
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="logo">SANDI</div>
+  <p>스마트 사내 비서</p>
+  <a class="btn android" href="https://play.google.com/store/apps/details?id=com.hi.pineapple&pcampaignid=web_share">🤖 Android — Google Play</a>
+  <a class="btn ios"     href="https://apps.apple.com/kr/app/샌디/id1521407322">🍎 iOS — App Store</a>
+  <p class="note">기기에 맞는 스토어로 자동 이동합니다</p>
+</body>
+</html>
